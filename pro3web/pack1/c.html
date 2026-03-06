@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+--- table(표) tag ---<br>
+<table border="1">
+    <tr>
+        <th>번호</th><th>이름</th><th>주소</th>
+    </tr>
+    <tr>
+        <td width="100">1</td><td>가나다</td><td>강남구역삼동</td>
+    </tr>
+    <tr>
+        <td>2</td><td></td><td></td>
+    </tr>
+</table>
+<br>
+열병합, 행병합<br>
+<table border = "1" width="200">
+    <tr>
+        <td colspan ="2">a</td>   <!--colspan ="2"는 열 2개 병합시키는 명령어-->
+        <td>b</td>
+        <td rowspan="2">c</td>    <!--rowspan="2"는 행 2개 병합시키는 명령어-->
+    </tr>
+    <tr>
+        <td>d</td>
+        <td>cell(셀)</td>
+        <td>     <!--표 안에 표 넣는 것-->
+            <table border="2">   
+                <tr>
+                    <td>kor</td>
+                    <td>eng</td>    
+                </tr>
+            </table>
+        </td>
+        <td>f</td>
+    </tr>
+</table>
+
+--- form 태그(자료 입력용 태크) ---
+<form method = "get">
+    1. 이름: <input type="text" name="name" id="irum" value="이기자" size="30" readonly>   <!--readonly는 웹상에서 읽기 전용이고 편집 불가-->
+    2. 비밀번호: <input type="password" name="pwd"> <br>     <!--"pwd"는 비밀번호 입력시 나타나는 것처럼 가려져서 나옴-->
+    3. 메세지: <textarea name ="msg" cols="50" rows="5"> 멀티라인텍스트 박스</textarea>
+    4. 학년: <input type ="radio" name="hak" value="1" checked>1학년
+            <input type ="radio" name="hak" value="2" >2학년   <!--radio: 반드시 한개만 선택해야 함-->
+            <input type ="radio" name="hak2" value="3" >3학년
+            <input type ="radio" name="hak2" value="4" >4학년 <br>    <!--hak, hak2로 각각 그룹이 지어짐. 즉, 1,2학년 중에 하나 고르고 3,4학년중에 하나 고를 수 있음-->
+    5. 과목: <input type ="checkbox" name="gwa" value="python">파이썬&nbsp;&nbsp;&nbsp;
+            <input type ="checkbox" name="gwa" value="C">C언어&nbsp;&nbsp;&nbsp;
+            <input type ="checkbox" name="gwa" value="java">자바<br>    <!--선택 안할수도 있고, 복수 선택을 할 수 있음-->
+    6. 지역: <select name="addr" multiple>
+                <option value="c" selected>시청</option>
+                <option value="j" >종로</option>
+                <option value="k" >강남</option>
+
+            </select>
+            <br>
+    7. <input type ="file" name "fname"><br>    <!--웹 상에서 파일을 업로드 할 수 있음-->
+    8. 숨김: <input type="hidden" name="ji" value="대한민국">
+    <br><br>
+    <input type="submit" value="전송확인">
+    <input type="reset" value="입력취소">
+
+
+    
+
+</form>
+</body>
+</html>

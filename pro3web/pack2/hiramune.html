@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김은혜씨 안녕하세요</title>
+</head>
+<body>
+<h1>김은혜</h1>씨의 정보를 내놓으세요.
+    <form action="cgi-bin/friend.py" method="get">
+이름: <input type="text" name="name" ><br/>
+전화: <input type="text" name="phone" ><br/>
+성별:
+    <input type="radio" name = "gen" value="남" checked>남자
+    <input type="radio" name = "gen" value="여" checked>여자
+    <br/>
+    <input type = "submit" value="서버로 자료 전송">
+
+    <img src = "data:image/jpeg;base64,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" width="100" height ="100" title="라무네" alt = "난 라무네야"/>
+</form>
+</body>
+</html>
